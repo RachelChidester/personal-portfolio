@@ -109,6 +109,7 @@ nav a:hover {
     padding: 0 2rem;
 }
 
+/* Section Title "Projects" */
 #projects h2 {
     font-size: 2rem;
     margin-bottom: 2rem;
@@ -133,12 +134,14 @@ ul.project li {
     gap: 1rem;
 }
 
+/* Title of projects */
 ul.project h3 {
     margin: 0;
     font-size: 1.5rem;
     color: #ffffff;
 }
 
+/* Description of projects */
 ul.project p {
     margin: 0;
     color: #aaaaaa;
@@ -146,6 +149,7 @@ ul.project p {
     line-height: 1.5;
 }
 
+/* Link to 'view project' */
 ul.project a {
     align-self: flex-start;
     text-decoration: none;
