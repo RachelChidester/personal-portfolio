@@ -2,108 +2,96 @@
 
 <html lang="en">
 
-    <head>
-        <meta charset="UTF-8">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="styles.css" />
-        <title>My Personal Portfolio</title>
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <script src="index.js" defer></script>
+    <title>My Personal Portfolio</title>
+</head>
 
-    <body>
-        <header>
-            <div class="topbar">
-                <div class="name">
-                    <h1>Rachel's Portfolio</h1>
-                </div>
-
-                <nav>
-                    <ul>
-                        <li><a href="https://github.com/rachelchidester">My Github</a></li>
-                        <li><a href="https://www.linkedin.com/">LinkedIn</a></li><!--My linkedIn account is acting up, i cant sign in so no profile right now-->
-                    </ul>
-                </nav>
+<body>
+    <header>
+        <div class="topbar">
+            <div class="name">
+                <h1>Rachel's Portfolio</h1>
             </div>
-        </header>
 
-        <main>
-            <section id="intro">
-                <div class="intro-content">
-                    <img class="picture" src="images/IMG_20261130_090840.jpg" alt="Picture of me">
-                    <div class="intro-text">
-                        <h2>About Me:</h2>
-                        <p>Hi! My name is Rachel Chidester. I am a student in the Software Development program at Btech.
-                            I have a wide variety of interests, including reading, gaming, boxing, and cooking. Right now,
-                            I am aspireing to be a full-stack devloper and work for my dad, who owns a software dev company.
-                        </p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="projects">
-                <h2>Projects</h2>
-                <ul class = "project">
-                    <li>
-                        <h3>First Project</h3>
-                        <a href="#">View Project</a>
-                        <p>This was my first super awsome project!</p>
-                    </li>
-                    <li>
-                        <h3>Second Project</h3>
-                        <a href="#">View Project</a>
-                        <p>Second awsome project!</p>
-                    </li>
-                    <li>
-                        <h3>Third Project</h3>
-                        <a href="#">View Project</a>
-                        <p>My best project yet, number 3!</p>
-                    </li>
+            <nav>
+                <ul>
+                    <li><a href="https://github.com/rachelchidester">My Github</a></li>
+                    <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+                    <!--My linkedIn account is acting up, i cant sign in so no profile right now-->
                 </ul>
-            </section>
+            </nav>
+        </div>
+    </header>
 
-            <section id="contact">
-                <h2>Contact me!</h2>
-                <blockquote>
-                    <h3>Interested? Contact me to make inquiries, give feedback, or ask general questions.</h3>
-                </blockquote>
+    <main>
+        <section id="intro">
+            <div class="intro-content">
+                <img class="picture" src="images/IMG_20261130_090840.jpg" alt="Picture of me">
+                <div class="intro-text">
+                    <h2>About Me:</h2>
+                    <p>Hi! My name is Rachel Chidester. I am a student in the Software Development program at Btech.
+                        I have a wide variety of interests, including reading, gaming, boxing, and cooking. Right now,
+                        I am aspireing to be a full-stack devloper and work for my dad, who owns a software dev company.
+                    </p>
+                </div>
+            </div>
+        </section>
 
-                <form method="POST" class="contact-form">
-                    <div class="input-row">
-                        <div class="input-group">
-                            <label for="first-name">First Name</label>
-                            <input id="first-name" type="text" placeholder="Enter your first name" required />
-                        </div>
-                        <div class="input-group">
-                            <label for="last-name">Last Name</label>
-                            <input id="last-name" type="text" placeholder="Enter your last name" required />
-                        </div>
-                    </div>
-                    <div class="input-row">
-                        <div class="input-group">
-                            <label for="subject">Subject</label>
-                            <select id="subject">
-                                <option value="inquiry" selected>Buisness Inquiry</option>
-                                <option value="feedback">Feedback</option>
-                                <option value="question">General Question</option>
-                            </select>
-                        </div>
-                        <div class="input-group">
-                             <label for="email">Email</label>
-                            <input id="email" type="text" placeholder="Enter your email" required />
-                        </div>
+        <section id="projects">
+            <h2>Projects</h2>
+            <ul class="project"></ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact me!</h2>
+            <blockquote>
+                <h3>Interested? Contact me to make inquiries, give feedback, or ask general questions.</h3>
+            </blockquote>
+
+            <form method="POST" class="contact-form">
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="first-name">First Name</label>
+                        <input id="first-name" type="text" placeholder="Enter your first name" required />
                     </div>
                     <div class="input-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" placeholder="Enter your message." required></textarea>
+                        <label for="last-name">Last Name</label>
+                        <input id="last-name" type="text" placeholder="Enter your last name" required />
                     </div>
+                </div>
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject">
+                            <option value="inquiry" selected>Buisness Inquiry</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="question">General Question</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input id="email" type="text" placeholder="Enter your email" required />
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Enter your message." required></textarea>
+                </div>
 
-                    <button type="submit">Contact Me</button>
-                </form>
-            </section>
-        </main>
+                <button type="submit">Contact Me</button>
+            </form>
+        </section>
+    </main>
 
-        <footer>Copyright 2024</footer>
-    </body>
+    <footer>Copyright 2024</footer>
+</body>
 
 </html>
